@@ -1,1 +1,1 @@
-Welcome to the hospitality wiki!
+# Introduction
