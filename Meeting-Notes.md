@@ -1,4 +1,4 @@
-## 2/23/2023
+## 2/23/2023 (Sprint 1 Planning)
 _sprint 1 planning_
 
 We met to discuss technical decisions, find a good time to meet in the future, and start assigning and creating user stories. We also collected a few questions to ask our client during the next meeting.
