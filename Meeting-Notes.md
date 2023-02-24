@@ -11,14 +11,17 @@ __Participants__: Blake, Brandon, Kevin
 We met to discuss technical decisions, find a good time to meet in the future, and start assigning and creating user stories. We also collected a few questions for our client during the next meeting.
 
 **Organizational Decisions**
+
 We have decided to have two scrums a week, we will have them every Tuesday at 4:30 pm and every Friday at 6:00 pm.
 
 **Technical Decisions**
+
 - We choose to use ZenHub to store our user stories due to its excellent integration with GitHub
 - We are choosing to follow the <ins>__main__</ins> <- <ins>__dev__</ins> <- <ins>__feature__</ins> branching structure. Develop branch holds current sprint changes, which are merged into the main at the end of each sprint.
 - Decided on GitHub PR template
 
 **Sprint 1 Planning**
+
 In this meeting, we also began sprint 1 planning.
 
 - Created user stories that align with sprint 1 goals.
