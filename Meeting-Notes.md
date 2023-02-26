@@ -1,3 +1,12 @@
+## 2/26/2023 (Weekly Report Meeting)
+__Time__: 1:00 PM - 1:30 PM
+
+__Duration__: 30 min.
+
+__Participants__: Blake, Brandon, Kevin
+
+Brief meeting to discuss our weekly report document. We spent a half hour working on a shared Word document to add what we had accomplished last week and what we are working towards in the next week. Afterwards we submitted this document on ICON as our weekly report. We also discussed a few additional assignment deadlines and how we will work towards them.
+
 ## 2/23/2023 (Sprint 1 Planning)
 
 _Sprint 1 planning_
