@@ -1,3 +1,18 @@
+## 2/28/2023 (Stand-up Meeting)
+__Time__: 4:30 PM - 4:45 PM
+
+__Duration__: 15 min.
+
+__Participants__: Blake, Brandon, Kevin
+
+Sprint 1 Stand-up Meeting
+
+- Blake: Worked on UI for setting doctor availability (similar design to when2meet).
+
+- Brandon: Created pull requests template. Started working on the homepage design.
+
+- Kevin: Finished registration page and functionality. He will make a pull request tonight or tomorrow.
+
 ## 2/26/2023 (Weekly Report Meeting)
 __Time__: 1:00 PM - 1:30 PM
 
