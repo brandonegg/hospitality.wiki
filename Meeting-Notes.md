@@ -1,11 +1,11 @@
 ## 2/28/2023 (Stand-up Meeting)
-__Time__: 4:30 PM - 4:45 PM
+__Time__: 4:30 PM - 4:40 PM
 
-__Duration__: 15 min.
+__Duration__: 10 min.
 
 __Participants__: Blake, Brandon, Kevin
 
-Sprint 1 Stand-up Meeting
+__Sprint 1 Stand-up Meeting__
 
 - __Blake__: Worked on UI for setting doctor availability (similar design to when2meet).
 
