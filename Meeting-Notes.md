@@ -1,3 +1,16 @@
+## 3/3/2023 (Stand-up Meeting)
+__Time__: 6:00 PM - 6:15 PM
+
+__Duration__: 15 min.
+
+__Participants__: Blake, Kevin
+
+__Sprint 1 Stand-up Meeting__
+
+- __Blake__: Had problem connecting to database. Added an appointment page for selecting appointments from availability.
+
+- __Kevin__: Finished login page and functionality. He will make a pull request tonight or tomorrow.
+
 ## 2/28/2023 (Stand-up Meeting)
 __Time__: 4:30 PM - 4:40 PM
 
