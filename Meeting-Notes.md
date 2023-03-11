@@ -1,3 +1,30 @@
+## 3/10/2023 (Sprint Planning)
+__Time__: 7:00 PM - 7:30 PM
+
+__Duration__: 30 min.
+
+__Participants__: Brandon, Blake, Kevin
+
+__Sprint 2 Stand-up Meeting__
+
+**Technical Updates:**
+- Moved from Zenhub to Github projects (Zenhub requires a monthly subscriptions now)
+
+**Planning:**
+- Added user stories to backlog for the following functionality:
+  - Creating/deleting/modifying beds for the hospital
+  - Assigning patients to beds
+  - Protected routes for users who are signed in (such as the user dashboard)
+  - Forget password functionality which will email a auth code so users can enter a new password
+  - Admin role assignment to users
+  - Verify appointment/handle doctor appointments for patients
+    - Notify doctor
+    - Ensure no overlap in appointments
+  - Allow doctor accounts to set appointment available
+
+The majority of stories mentioned about were assigned points through the planning poker method to be worked on throughout the duration of sprint2.
+
+
 ## 3/3/2023 (Stand-up Meeting)
 __Time__: 6:00 PM - 6:15 PM
 
