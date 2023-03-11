@@ -11,6 +11,8 @@ __Sprint 2 Stand-up Meeting__
 - Moved from Zenhub to Github projects (Zenhub requires a monthly subscriptions now)
 
 **Planning:**
+- Setup github projects
+- reviewed meeting availability and timeline for the upcomming weeks when we return from break
 - Added user stories to backlog for the following functionality:
   - Creating/deleting/modifying beds for the hospital
   - Assigning patients to beds
