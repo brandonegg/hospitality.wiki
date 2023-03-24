@@ -5,7 +5,7 @@ __Duration__: 30 min.
 
 __Participants__: Brandon, Blake, Kevin
 
-__Sprint 2 Stand-up Meeting__
+__Sprint 3 Stand-up Meeting__
 
 **Technical Updates:**
 - Merged doctor scheduling into production branch!
