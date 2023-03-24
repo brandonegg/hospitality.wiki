@@ -27,7 +27,7 @@ __Sprint 2 Stand-up Meeting__
 The majority of stories mentioned about were assigned points through the planning poker method to be worked on throughout the duration of sprint2.
 
 ## 3/21/2023 (Sprint Planning)
-__Time__: ~~4:30 PM - 5:00 PM~~ **CANCELED**
+__Time__: ~~4:30 PM - 5:00 PM~~ **CANCELLED**
 
 We typically host a meeting every Tuesday and Friday but decided to cancel this meeting to focus on getting approval of our technology stack and verifying we are okay to move forward with what we have.
 
