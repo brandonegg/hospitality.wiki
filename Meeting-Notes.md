@@ -1,3 +1,30 @@
+## 3/31/2023 (Iteration1 Wrapup)
+__Time__: 6:00 PM - 7:00 PM
+
+__Duration__: 1 hour
+
+__Participants__: Brandon, Blake, Kevin
+
+__Iteration 1 Wrapup Planning__
+
+- Reviewed the various assignments on ICON and what documents we would need to submit for iteration 1.
+- Prepared general templates for each of the documents
+- Assigned each person to specific portions of the document to complete
+We touched base, made sure everyone was aware of what needed to be completed, and created a meeting time on Sunday at 3pm where we could touch base once all of our parts for the document had been completed and added.
+
+## 3/28/2023 (Sprint Planning)
+__Time__: 4:30 PM - 4:45 PM
+
+__Duration__: 15 min.
+
+__Participants__: Brandon, Blake, Kevin
+
+__Sprint 3 Stand-up Meeting__
+
+**Technical Updates:**
+- Discussed progress on relevant features for the sprint.
+- Planning next (and additional) meeting times to wrap up required documents for iter1.
+
 ## 3/24/2023 (Sprint Planning)
 __Time__: 6:00 PM - 6:30 PM
 
