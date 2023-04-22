@@ -33,3 +33,14 @@ Throughout the development process, each step outlined below has a specific set 
 At the end of each sprint, the current state of the develop branch is tested and then merged into main to be rolled out to the product.
 
 # Stack
+We have decided to follow several of the tools used in the [t3 stack](https://create.t3.gg/)
+
+- Prisma: MySQL DB tool
+- tRPC: Type safe RPC backend API
+- NextJS: Website development framework
+- TailWindCSS: Functional CSS
+- TypeScript: Type safety with JavaScript
+- eslintrc/prettier: Code linting using the prettier ruleset
+- playwright: Behavioral (browser) end-to-end tests
+- JUnit: functional tests
+- Github Actions: CI/CD
