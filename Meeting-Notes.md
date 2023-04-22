@@ -1,3 +1,77 @@
+## 4/21/2023 (Standup)
+__Time__: 6:30 PM - 6:45 PM
+
+__Duration__: 15 minutes
+
+__Participants__: Brandon, Blake, Kevin
+
+__Sprint 2 Standup__
+
+Go over progress of sprint 2 and any bottlenecks/roadblocks the team is facing.
+
+## 4/18/2023 (Iteration 2 Sprint 2 Planning)
+__Time__: 4:30 PM - 5:00 PM
+
+__Duration__: 30 minutes
+
+__Participants__: Brandon, Blake, Kevin
+
+__Sprint 2 Planning__
+
+- Create task for post visit summary
+- Create task for prescribing medications
+- Create task for prescribing lab tests
+
+## 4/14/2023 (Standup)
+__Time__: 6:00 PM - 6:15 PM
+
+__Duration__: 15 minutes
+
+__Participants__: Brandon, Blake, Kevin
+
+__Sprint 1 Standup__
+
+Discussed progress and bottlenecks in sprint 1.
+This sprint much of our stories overlap and depend on each other so we spent some time planning out overall data structures to assure alignment with the team.
+
+## 4/11/2023 (Iteration 2 Sprint 1 Planning)
+__Time__: 4:30 PM - 5:00 PM
+
+__Duration__: 30 minutes
+
+__Participants__: Brandon, Blake, Kevin
+
+__Sprint 1 planning for Iteration 2__
+
+- Assigned stories for iter2 sprint 1
+- Created task for creating bill rates
+- Created task for creating invoices
+- Created task for making payments on invoices
+- Added all new tasks to project with acceptance criteria and user story.
+- Completed remaining documents from previous sprint
+
+## 4/7/2023 (Iteration 1 Demo)
+__Time__: 1:00 PM - 1:15 PM
+
+__Duration__: 15 minutes
+
+__Participants__: Brandon, Blake, Kevin
+
+__Iteration 1 Demo for TA__
+
+Showed the TA our progress from iteration 1 over zoom. Received good feedback!
+
+## 4/4/2023 (Planning Meeting)
+__Time__: 4:30 PM - 5:30 PM
+
+__Duration__: 1 hour
+
+__Participants__: Brandon, Blake, Kevin
+
+__Iteration 1 Demo Planning and Video__
+
+We met as a team to plan how we would demo the application for iteration 1 progress. We found a time that worked with everyone to schedule our meeting with the TA and then record a quick demo to rehearse it.
+
 ## 3/31/2023 (Iteration1 Wrapup)
 __Time__: 6:00 PM - 7:00 PM
 
