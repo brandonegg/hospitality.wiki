@@ -1,3 +1,39 @@
+## 4/25/2023 (Iteration 2 Wrapup)
+__Time__: 4:00 PM - 5:00 PM
+
+__Duration__: 1 hour
+
+__Participants__: Brandon, Blake, Kevin
+
+__Sprint 2 Standup__
+
+- Go over progress of sprint 2 and any bottlenecks/roadblocks the team is facing.
+- Discuss meeting on Sunday for an extended time so we can wrap up iteration 2 documents. Found a time that worked best for team.
+
+## 4/25/2023 (Standup)
+__Time__: 6:00 PM - 6:15 PM
+
+__Duration__: 15 minutes
+
+__Participants__: Brandon, Blake, Kevin
+
+__Sprint 2 Standup__
+
+- Go over progress of sprint 2 and any bottlenecks/roadblocks the team is facing.
+- Discuss meeting on Sunday for an extended time so we can wrap up iteration 2 documents. Found a time that worked best for team.
+
+## 4/25/2023 (Standup)
+__Time__: 4:30 PM - 4:45 PM
+
+__Duration__: 15 minutes
+
+__Participants__: Brandon, Blake, Kevin
+
+__Sprint 2 Standup__
+
+Go over progress of sprint 2 and any bottlenecks/roadblocks the team is facing.
+
+
 ## 4/21/2023 (Standup)
 __Time__: 6:30 PM - 6:45 PM
 
