@@ -1,5 +1,4 @@
 # Getting Started
-## Environment Setup
 
 ## Useful commands
 
